@@ -1,16 +1,14 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm ninivmon
 
-<!--
-**ninivmon/ninivmon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mainly writing ninivmon; occasionally documenting what I learn.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ninivmon&theme=onedark" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=ninivmon&theme=onedark&no-frame=true&row=1&column=4" />
+
+![Profile views](https://komarev.com/ghpvc/?username=ninivmon&color=F05138)
